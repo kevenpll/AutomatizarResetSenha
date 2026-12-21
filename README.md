@@ -1,4 +1,4 @@
-# 🤖 JMS Reset em Lote — Automação RPA para Redefinição de Senhas
+# JMS Reset em Lote — Automação RPA para Redefinição de Senhas
 
 ![Manifest V3](https://img.shields.io/badge/Chrome%20%2F%20Edge-Manifest%20V3-blue?style=flat-square)
 ![Categoria](https://img.shields.io/badge/Categoria-RPA%20%2F%20Automa%C3%A7%C3%A3o%20Web-red?style=flat-square)
@@ -8,7 +8,7 @@ Extensão de navegador (**Microsoft Edge / Google Chrome**) desenvolvida como so
 
 ---
 
-## 🎯 Problema e Solução RPA
+## Problema e Solução RPA
 
 Em operações com alto volume de usuários, a redefinição manual de senhas exige repetir dezenas de cliques por matrícula: limpar filtros, pesquisar o usuário, localizar a linha na tabela, abrir o modal de redefinição, resetar a senha do sistema web, copiar a senha gerada, confirmar e repetir todo o fluxo para o aplicativo/PDA.
 
@@ -16,7 +16,7 @@ Esta extensão atua como um **robô RPA embarcado diretamente no navegador (DOM 
 
 ---
 
-## 📸 Capturas de Tela
+## Capturas de Tela
 
 ### Painel de Automação RPA na Página do JMS
 Interface flutuante injetada via **Shadow DOM** sobre a tela *Gerenciamento de usuários*, permitindo colar a lista de matrículas, ajustar a velocidade de execução, acompanhar o progresso em tempo real e copiar o relatório consolidado:
@@ -30,7 +30,7 @@ Por segurança, o robô inicia **sempre desativado** ao abrir o navegador (`OFF`
 
 ---
 
-## ⚙️ Fluxo de Execução do Robô (Pipeline RPA)
+## Fluxo de Execução do Robô (Pipeline RPA)
 
 Para cada matrícula informada na lista (removendo linhas vazias e duplicadas automaticamente), o agente RPA executa a seguinte sequência:
 
