@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "JMS Reset em Lote",
+  "version": "1.1.3",
+  "description": "Reseta a senha do Sistema JMS e do Correio APP para uma lista de matrículas e mostra o resultado.",
+  "permissions": ["storage"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "JMS Reset em Lote",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://jmsbr.jtjms-br.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
